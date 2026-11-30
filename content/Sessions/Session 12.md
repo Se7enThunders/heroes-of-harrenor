@@ -29,7 +29,7 @@ played: 2025-08-24
 - [[Joran Jotunsson|Joran]] has words about his distaste for heat and sand, and how he's glad to be back north in cold weather.
 - [[Tiberius]] is united with his family--a wife, daughter, and son.
 - [[Raouen Sanderfell|Raouen]] shares a letter he was handed by a spy here in [[Grimhold]] on their return.
-	- It details his sister and her husband being held at the [[Blackbear Inn]], 3 days ride from here.
+	- It details his sister and her husband being held at the [[Black Bear Inn]], 3 days ride from here.
 	- He has a 2 week deadline to show up.
 	- He is to "come alone" if he's to see them alive again. An obvious trap.
 - We arrive with [[Ahmed Al-Zahim|Ahmed]] at [[House Grimston|Grimston]]'s meeting, a small feast prepared for us.
@@ -60,7 +60,7 @@ played: 2025-08-24
 	- [[Joran Jotunsson|Joran]] is happy for this, but is pressed for time to move out to help [[Raouen Sanderfell|Roauen]]'s family.
 	- The bishop speaks a blessing on [[Joran Jotunsson|Joran]] who welcomes in earnestly.
 - [[Theodore Silver|Theo]] says his goodbyes to [[Beatrice Silver|Beatrice]], entrusting her to summon [[Therond]] if necessary.
-- [[Theodore Silver|Theo]] talks to [[Tiberius]] about joining. He does not, but gives intel on the [[Blackbear Inn]].
+- [[Theodore Silver|Theo]] talks to [[Tiberius]] about joining. He does not, but gives intel on the [[Black Bear Inn]].
 	- It's by a river and is very isolated.
 - [[Joran Jotunsson|Joran]] gathers the freedmen who will listen to him and gives a speech, begging some of them to help rescue Rauoen's sister and brother-in-law.
 - Only two men, [[Marcus Freeman|Marcus]] and [[Lucias Freeman]], are the names of the men who agree to help us. ![[Session 12 art 2.jpg|hh-pop]]

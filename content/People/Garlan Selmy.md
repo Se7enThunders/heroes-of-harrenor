@@ -15,7 +15,7 @@ Status: <span class="st-dead">DEAD</span>, First seen: S12
 
 ## What we know
 
-Killed on [[Lord Thomas Baring|Baring]]'s order at [[Blackbear Inn]] (S13) when [[Lord Thomas Baring|Baring]] learned party was outside.
+Killed on [[Lord Thomas Baring|Baring]]'s order at [[Black Bear Inn]] (S13) when [[Lord Thomas Baring|Baring]] learned party was outside.
 
 ## Appears in
 

@@ -16,7 +16,7 @@ Status: <span class="st-unknown">UNKNOWN</span>, First seen: S12
 
 ## What we know
 
-Merchant from [[The colonies|the colonies]]; rode with [[Marcus Freeman|Marcus]] on [[Blackbear Inn]] rescue.
+Merchant from [[The colonies|the colonies]]; rode with [[Marcus Freeman|Marcus]] on [[Black Bear Inn]] rescue.
 
 ## Appears in
 

@@ -15,7 +15,7 @@ Status: <span class="st-unknown">UNKNOWN</span>, First seen: S12
 
 ## What we know
 
-Smith from [[The colonies|the colonies]]; some combat experience; better with sword than bow. Joined [[Blackbear Inn]] rescue.
+Smith from [[The colonies|the colonies]]; some combat experience; better with sword than bow. Joined [[Black Bear Inn]] rescue.
 
 ## Appears in
 

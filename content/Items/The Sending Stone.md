@@ -10,7 +10,7 @@ aliases:
 **Where it is:** [[Brutus]] holds one; [[Raouen Sanderfell|Raouen]] carried the other  
 **First seen:** S13
 
-Found on [[Raouen Sanderfell|Raouen]] at the [[Blackbear Inn]]. [[Theodore Silver|Theo]] used it to warn [[Brutus]] and [[Stag's Rest]] (S29).
+Found on [[Raouen Sanderfell|Raouen]] at the [[Black Bear Inn]]. [[Theodore Silver|Theo]] used it to warn [[Brutus]] and [[Stag's Rest]] (S29).
 
 ## Appears in
 

@@ -13,7 +13,7 @@ played: 2025-10-05
 ## Previously
 
  - The party encountered a mysterious [[Artorius|Outrider]] after finding a dead [[The Black Hands|Black Hand]] assassin, noting his strangely warm hand and ancient gear. [[Joran Jotunsson|Joran]] and the party speculated he might be a supernatural being.
-- The party's plan to save [[Alanna Selmy|Alanna]] was a complete failure. [[Raouen Sanderfell|Raouen]] was sent into the [[Blackbear Inn]] alone, was beaten, and his brother-in-law [[Garlan Selmy|Garlan]] was killed by [[Lord Thomas Baring|Lord Baring]].
+- The party's plan to save [[Alanna Selmy|Alanna]] was a complete failure. [[Raouen Sanderfell|Raouen]] was sent into the [[Black Bear Inn]] alone, was beaten, and his brother-in-law [[Garlan Selmy|Garlan]] was killed by [[Lord Thomas Baring|Lord Baring]].
 - [[Raouen Sanderfell|Raouen]] was tasked with a new mission by [[Lord Thomas Baring|Baring]]: to retrieve [[Robert Lancaster]] from the [[House Grey|Grey]]'s camp and deliver him to [[Kingsmont]] where he will meet [[Titus Lancaster]], or else his sister will be tortured.
 - The party decides to double cross the [[House Grey|Grey]]'s and trade [[Robert Lancaster]] for [[Alanna Selmy|Alanna]] instead of [[Sophia Grey]], but quickly have that plan thwarted.
 - The party, with a new purpose, traveled back to [[Henry Grey]]'s camp. They were met by [[Sir Baylon Stelaris|Baylon Stelaris]] who was assigned to escort the party to [[Kingsmont]] to trade [[Robert Lancaster]] for [[Sophia Grey]].

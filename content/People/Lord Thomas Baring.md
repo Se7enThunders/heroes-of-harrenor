@@ -19,7 +19,7 @@ Status: <span class="st-alive">ALIVE</span>, First seen: S6
 
 ## What we know
 
-Sigil [[The Mockingbird|mockingbird]]. [[Raouen Sanderfell|Raouen]]'s former handler. At [[Blackbear Inn]] had [[Raouen Sanderfell|Raouen]] beaten, [[Garlan Selmy|Garlan]] killed, ordered [[Raouen Sanderfell|Raouen]] to fetch [[Robert Lancaster]]. [[The Mockingbird|Mockingbird]] pins/rings turned up on [[Sunwatch bandit leader]], an [[Oldport]] courier, and a [[Colonial Bank]] banker. Note in S19 said he knows where party is.
+Sigil [[The Mockingbird|mockingbird]]. [[Raouen Sanderfell|Raouen]]'s former handler. At [[Black Bear Inn]] had [[Raouen Sanderfell|Raouen]] beaten, [[Garlan Selmy|Garlan]] killed, ordered [[Raouen Sanderfell|Raouen]] to fetch [[Robert Lancaster]]. [[The Mockingbird|Mockingbird]] pins/rings turned up on [[Sunwatch bandit leader]], an [[Oldport]] courier, and a [[Colonial Bank]] banker. Note in S19 said he knows where party is.
 
 ## Appears in
 

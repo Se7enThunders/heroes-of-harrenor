@@ -13,7 +13,7 @@ aliases:
 
 **Quest 13** · **Status:** <span class="st-alive">COMPLETED</span> · **Sessions:** S13-S17
 
-**Goal:** After the Blackbear Inn, bring [[Robert Lancaster]] to Kingsmont.
+**Goal:** After the [[Black Bear Inn]], bring [[Robert Lancaster]] to Kingsmont.
 
 **What happened:** Robert insulted the party and [[Sir Baylon Stelaris|Baylon]] stopped [[Joran Jotunsson|Joran]] from striking him. At Kingsmont [[Titus Lancaster|Titus]] met Raouen, and later [[Sir Eamon Douglas|Eamon Douglas]] was traded for Robert (S17).
 

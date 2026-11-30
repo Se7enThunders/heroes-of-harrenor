@@ -14,11 +14,11 @@ played: 2025-09-14
 
  - The party and a large group of freedmen arrived at [[Grimhold]], a fortress on the border of [[Harrenor]]. They were greeted by [[Torren Grimston]], who promised a proper burial for [[Sahir Ebon'Sayid|Sahir]].
 - The group learned that the war in [[Harrenor]] had gone poorly, with [[Ra'Haadi forces|Ra'Haadi]] pirates sacking [[Oldport]] and [[Stag's Rest]].
-- [[Raouen Sanderfell|Raouen]] revealed his true identity as a spy for [[Lord Thomas Baring]] and received a letter with a two-week deadline, detailing a trap to capture him, using his sister and brother-in-law as bait at the [[Blackbear Inn]].
+- [[Raouen Sanderfell|Raouen]] revealed his true identity as a spy for [[Lord Thomas Baring]] and received a letter with a two-week deadline, detailing a trap to capture him, using his sister and brother-in-law as bait at the [[Black Bear Inn]].
 - [[Joran Jotunsson|Joran]] gave a speech and recruited two new men named [[Marcus Freeman|Marcus]] and [[Lucias Freeman]], they and the party setting off to rescue [[Raouen Sanderfell|Raouen]]'s family.
 - They were ambushed by [[The Black Hands|Black Hands]], a group of [[Sable Wardens]], who were skilled in combat and magic. The party fought and defeated them, gaining some gold and valuable experience.
 - [[Theodore Silver|Theo]]'s [[The Palantir|palantir]] started acting up. [[Raouen Sanderfell|Raouen]] thinks attuning to it could be helpful.
-- The party finished setting up camp after their difficult battle, preparing for the rest of their journey to the [[Blackbear Inn]].
+- The party finished setting up camp after their difficult battle, preparing for the rest of their journey to the [[Black Bear Inn]].
 
 ## Now
 

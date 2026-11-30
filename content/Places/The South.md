@@ -15,7 +15,7 @@ Seat [[Stag's Rest]]; [[House Grey]]. Suffered most from [[Ra'Haadi forces|Ra'Ha
 - [[Sunwatch]]
 - [[Grimhold]]
 - [[Giant's Gap]]
-- [[Blackbear Inn]]
+- [[Black Bear Inn]]
 - [[The caged-prisoner village]]
 - [[Highwaymen's road]]
 
