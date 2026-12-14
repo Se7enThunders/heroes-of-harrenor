@@ -20,14 +20,15 @@ aliases:
 
 ## What we know
 
-- [[Raouen Sanderfell|Raouen]] took the ring and attuned (S22). Draven wears it on a chain now.
-- The ring stirs the palantir. Joran's guess: the ring is a key.
-- Raouen scried [[Alanna Selmy]] through the palantir and felt an eye watching (S13).
+- [[Raouen Sanderfell|Raouen]] took the ring and attuned (S22). [[Draven Throssenheiser|Draven]] wears it on a chain on the road south to [[Grimhold]].
+- The ring stirs [[The Palantir|the palantir]]. Joran's guess: the ring is a key.
+- [[Raouen Sanderfell|Raouen]] scried [[Alanna Selmy]] through the palantir and felt an eye watching (S13).
 - [[Sahir Ebon'Sayid|Sahir]] told Theo to keep the palantir hidden (S10).
+- Confirmed in S31: [[Raouen Sanderfell|Raouen]] was carrying [[The Palantir|the palantir]] into [[Sanctuary]] (leaving the four on the road with no way to scry), and got his gear — including the orb — back when [[Jean Sanderfell]] released him before riding to [[Ashen Keep]].
 
 ## Leads
 
-- Raouen is the one who can use the palantir, and he is a prisoner. Another reason to free him.
+- Reunite [[Raouen Sanderfell|Raouen]] (with [[The Palantir|the palantir]]) and [[Draven Throssenheiser|Draven]] (with [[The Black Ring|the black ring]]).
 
 ## Key people
 
@@ -35,6 +36,6 @@ aliases:
 
 ## Read more
 
-Sessions: [[Session 22|S22]] ([[Joran's Journal#Session 22|journal]])
+Sessions: [[Session 22|S22]] ([[Joran's Journal#Session 22|journal]]), [[Session 31|S31]] ([[Joran's Journal#Session 31|journal]])
 
 Back to the [[Quest Log]]

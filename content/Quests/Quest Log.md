@@ -5,7 +5,7 @@ hh: reference
 automatic-linker-off: true
 ---
 
-*Joran Jotunsson's quest log. Updated: After Session 30 (Sanctuary).*
+*Joran Jotunsson's quest log. Updated: After Session 31 (Ashen Keep & Black Bear Inn).*
 
 Every quest page is numbered in the order the party received it. Pages live in two folders, `Current` and `Completed`. When a quest ends, its page moves to `Completed` and keeps its number.
 
@@ -15,16 +15,16 @@ Every quest page is numbered in the order the party received it. Pages live in t
 
 | Urgency | # | Quest | Why it matters now |
 |---|---|---|---|
-| <span class="bc-1">BEACON 1</span> | 23 | [[23 Hold Grimhold Against the 7th Jihad\|Hold Grimhold Against the 7th Jihad]] | A 100,000-man Ra'Haadi host is massing on Grimhold. |
-| <span class="bc-1">BEACON 1</span> | 27 | [[27 Free Theo and Raouen\|Free Theo and Raouen]] | Theo and Raouen were captured at Sanctuary; Joran vowed to open their cage. |
-| <span class="bc-2">BEACON 2</span> | 28 | [[28 Keep House Grey Standing\|Keep House Grey Standing]] | The Grey leadership is gone; Sophia and the southern lords are what is left. |
-| <span class="bc-2">BEACON 2</span> | 29 | [[29 Answer the Sanctuary Betrayal\|Answer the Sanctuary Betrayal]] | Douglas and the Lancasters murdered Henry under guest rights. |
+| <span class="bc-1">BEACON 1</span> | 23 | [[23 Hold Grimhold Against the 7th Jihad\|Hold Grimhold Against the 7th Jihad]] | A 100,000-man Ra'Haadi host marches on Grimhold; Torren sends riders for help while Baylon musters men. |
+| <span class="bc-1">BEACON 1</span> | 27 | [[27 Free Theo and Raouen\|Free Theo and Raouen]] | Theo picked his locks inside Ashen Keep; Raouen just arrived at his cell with Lord Otto Cromwell. |
+| <span class="bc-2">BEACON 2</span> | 28 | [[28 Keep House Grey Standing\|Keep House Grey Standing]] | Henry and Audrey are dead; Sophia is captive; Carter Grey is alive; Cromwell aims to take Stag's Rest. |
+| <span class="bc-2">BEACON 2</span> | 29 | [[29 Answer the Sanctuary Betrayal\|Answer the Sanctuary Betrayal]] | Douglas, Lancaster, and turncoat Cromwell murdered Henry, blocked Godric, and colluded with Ra'Haad. |
 | <span class="bc-3">BEACON 3</span> | 10 | [[10 Break the Sable Wardens\|Break the Sable Wardens]] | The Wardens remain a hidden threat to Draven and the elves. |
 | <span class="bc-3">BEACON 3</span> | 20 | [[20 Ring the Third Bell\|Ring the Third Bell]] | Two bells rung; the third is far south in the desert. |
 | <span class="bc-3">BEACON 3</span> | 26 | [[26 Find Draven's Sister and Relight the Flame\|Find Draven's Sister and Relight the Flame]] | The flame is dead; Draven's sister is the next handmaiden. |
 | <span class="bc-4">BEACON 4</span> | 3 | [[03 Joran's Father and the Fight for His Soul\|Joran's Father and the Fight for His Soul]] | The dark father in the visions and what he wants from Joran. |
 | <span class="bc-4">BEACON 4</span> | 25 | [[25 Redeem the Elven Caravan\|Redeem the Elven Caravan]] | A caravan of elven women passed the party and was left behind. |
-| <span class="bc-5">BEACON 5</span> | 19 | [[19 What the Black Ring and Palantir Unlock\|What the Black Ring and Palantir Unlock]] | The ring is a key to the palantir; nobody knows to what. |
+| <span class="bc-5">BEACON 5</span> | 19 | [[19 What the Black Ring and Palantir Unlock\|What the Black Ring and Palantir Unlock]] | Draven carries the black ring on the road; Raouen recovered the palantir at Ashen Keep. |
 | <span class="bc-5">BEACON 5</span> | 21 | [[21 Ahmed's Plate Mail\|Ahmed's Plate Mail]] | Joran promised Ahmed a set of plate. |
 
 ## Current quests, in the order received

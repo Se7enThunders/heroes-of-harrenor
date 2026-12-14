@@ -15,9 +15,9 @@ Status: <span class="st-dead">DEAD</span>, First seen: S12
 
 ## What we know
 
-Killed on [[Lord Thomas Baring|Baring]]'s order at [[Black Bear Inn]] (S13) when [[Lord Thomas Baring|Baring]] learned party was outside.
+Killed at [[Black Bear Inn]] (S13) when [[Lord Thomas Baring|Baring]] learned the party was outside. In S31, [[Jean Sanderfell]] coldly admitted to [[Raouen Sanderfell|Raouen]] that he had [[Garlan Selmy|Garlan]] killed because he had "no lands, no titles, nothing," clearing the way to marry [[Alanna Selmy]] to [[Lord Otto Cromwell]].
 
 ## Appears in
 
-**Session notes:** [[Session 13|S13]], [[Session 14|S14]]  
-**Joran's journal:** [[Joran's Journal#Session 13|S13]]
+**Session notes:** [[Session 13|S13]], [[Session 14|S14]], [[Session 31|S31]]  
+**Joran's journal:** [[Joran's Journal#Session 13|S13]], [[Joran's Journal#Session 31|S31]]

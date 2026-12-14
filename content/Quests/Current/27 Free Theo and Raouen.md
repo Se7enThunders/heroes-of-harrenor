@@ -14,27 +14,28 @@ aliases:
 
 **Quest 27** · **Status:** <span class="st-captive">CURRENT</span> · **Urgency:** <span class="bc-1">BEACON 1</span> · **Since:** Session 30
 
-**Goal:** Get [[Theodore Silver|Theo]] and [[Raouen Sanderfell|Raouen]] out of Lancaster and Douglas hands alive. At Sanctuary [[Joran Jotunsson|Joran]] begged the others to retreat and left them behind. His vow: "let me be the one who opens their cage."
+**Goal:** Get [[Theodore Silver|Theo]] out of [[House Cromwell|Cromwell]]'s dungeons at [[Ashen Keep]] and reunite with [[Raouen Sanderfell|Raouen]] alive. At [[Sanctuary]] [[Joran Jotunsson|Joran]] begged the others to retreat and left them behind. His vow: "let me be the one who opens their cage."
 
-**Why this level:** Two party members are prisoners right now, and the people holding them just murdered a king under guest rights. [[Edward Grey]] was executed by the same side. Every day gives the captors more time to decide what to do with them. This competes with the Grimhold quest for the party's time, which is why the two are both at the top level.
+**Why this level:** [[Theodore Silver|Theo]] is being tortured at [[Ashen Keep]] by [[Roose Cromwell]] (though he has secretly picked his own locks), and the people holding him murdered [[Henry Grey]] under guest rights. [[Raouen Sanderfell|Raouen]] was released with his gear and just walked down to [[Theodore Silver|Theo]]'s cell alongside [[Lord Otto Cromwell]]. This competes with [[23 Hold Grimhold Against the 7th Jihad|Grimhold]] for the party's time, which is why both sit at the top level.
 
 ## What we know
 
-- Taken at [[Sanctuary]] (S30) in the Douglas + Lancaster ambush. Raouen was spared on his father's order; Theo was taken alive.
-- [[Jean Sanderfell]], Raouen's father, is the man who stabbed [[Henry Grey]] "with Titus Lancaster's regards."
-- Theo is Lord of [[Sunwatch]]. At the council [[Henry Grey|Henry]] asked for Theo and Raouen by name ("Names draw arrows").
-- [[Raouen Sanderfell|Raouen]] is also [[Lord Thomas Baring|Baring]]'s spy, and Baring holds his sister [[Alanna Selmy]]. He is worth a lot to more than one side.
-- Retreated with the Grey survivors: [[Dharshoon]], [[Draven Throssenheiser|Draven]], [[Hadron Ironwood|Hadron]] and Joran.
+- Taken at [[Sanctuary]] (S30) in the Douglas + Lancaster ambush. [[House Cromwell]] turned traitor and hauled [[Theodore Silver|Theo]] in an iron cage to [[Ashen Keep]] (stripping him of gear including [[Radiance]]).
+- At [[Ashen Keep]] (S31), [[Roose Cromwell]] tore off [[Theodore Silver|Theo]]'s fingernails and flayed skin from his arm over [[Carter Grey]]'s whereabouts and [[Henry Grey's Will|King Henry Grey's sealed, blank-looking will]], even murdering a captive [[House Grey|Grey]] soldier outside [[Theodore Silver|Theo]]'s bars.
+- Using a rat-dropped finger bone and the slain soldier's gnawed hand, [[Theodore Silver|Theo]] secretly picked both his shackles and cell door lock, then feigned still being chained to ambush the next visitor.
+- [[Jean Sanderfell]] held [[Raouen Sanderfell|Raouen]] in guarded rooms west of [[Sanctuary]], admitted killing [[Garlan Selmy]], announced [[Alanna Selmy]]'s marriage to [[Lord Otto Cromwell]], and ordered [[Raouen Sanderfell|Raouen]] to assassinate [[Roose Cromwell]] (and any child [[Sophia Grey]] carries by him) before riding to [[Kingsmont]].
+- Released days later with his gear (including [[The Palantir|the palantir]]), [[Raouen Sanderfell|Raouen]] rode to [[Ashen Keep]], where [[Lord Otto Cromwell|Otto]] led him straight down to [[Theodore Silver|Theo]]'s cell.
+- Retreated with the Grey survivors: [[Dharshoon]], [[Draven Throssenheiser|Draven]], [[Hadron Ironwood|Hadron]], and [[Joran Jotunsson|Joran]] (heading to [[Grimhold]], still unsure in character whether [[Theodore Silver|Theo]] or [[Raouen Sanderfell|Raouen]] lived).
 
 ## Leads
 
+- [[Raouen Sanderfell|Raouen]] is right outside [[Theodore Silver|Theo]]'s unlocked cell with [[Lord Otto Cromwell]] and carries [[The Palantir|the palantir]].
 - [[Sir Eamon Douglas]] may still be held by the Greys (unconfirmed). He would be leverage against [[Lord Callum Douglas|Lord Douglas]].
-- [[Brutus]] at [[Sunwatch]] can be reached for men or news, if the party has any way to send a message.
-- Where the prisoners are being held is not in the notes yet.
+- [[Brutus]] at [[Sunwatch]] holds a [[The Sending Stone|sending stone]] and can be reached for men or news if the party can contact him.
 
 ## Key people
 
-[[Theodore Silver|Theo]], [[Raouen Sanderfell|Raouen]], [[Jean Sanderfell]], [[Titus Lancaster]], [[Lord Callum Douglas|Lord Douglas]]
+[[Theodore Silver|Theo]], [[Raouen Sanderfell|Raouen]], [[Lord Otto Cromwell]], [[Roose Cromwell]], [[Jean Sanderfell]], [[Titus Lancaster]], [[Lord Callum Douglas|Lord Douglas]], [[Carter Grey]]
 
 ## Related events
 
@@ -42,6 +43,6 @@ aliases:
 
 ## Read more
 
-Sessions: [[Session 30|S30]] ([[Joran's Journal#Session 30|journal]])
+Sessions: [[Session 30|S30]] ([[Joran's Journal#Session 30|journal]]), [[Session 31|S31]] ([[Joran's Journal#Session 31|journal]])
 
 Back to the [[Quest Log]]
